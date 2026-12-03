@@ -7,3 +7,12 @@ The board's kernel, NPU driver and library come from [jbuck2005/orangepi6](https
 The station software itself lives in un-subscribird and carries no NPU code.
 
 Status: planning. See `HISTORY.md`.
+
+## Contributing
+
+Ideas and help are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md), and [SECURITY.md](SECURITY.md) to report a
+security problem privately.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). Models and datasets keep their own licences.
