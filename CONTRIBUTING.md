@@ -19,7 +19,7 @@ Training data for un-subscribird comes from real households.
 - Open pull requests against `edge`, not `main`. Name your branch `dev/<topic>`.
 - Your pull request is merged as a single commit under the maintainer's name, with a message like
   "Based on #123 by @you", and you're credited there. Your own commit messages and trailers aren't kept.
-- **No AI attribution.** Using AI tools is fine, but remove `Co-Authored-By` trailers for AI tools and
+- **No AI attribution.** Using AI tools is fine, but remove AI co-author trailers and
   "Generated with" lines. You're responsible for everything you submit.
 - A security problem goes through [SECURITY.md](SECURITY.md), not a public issue.
 
